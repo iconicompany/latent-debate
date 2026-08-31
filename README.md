@@ -1,5 +1,8 @@
 # Latent Debate Between LoRA Experts — and the point where it stops being auditable
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22214122.svg)](https://doi.org/10.5281/zenodo.22214122)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Several LoRA adapters share one frozen Qwen2.5-3B and assess a technical interview. Instead of
 exchanging text, they exchange **hidden states**. This repository contains the data, the code and
 the raw outputs behind three findings — two positive and one negative.
@@ -141,6 +144,22 @@ no personal data.
 
 Trained LoRA adapters (115 MB each). They are reproducible from `data/` plus `train/dump_latent.py`;
 budget roughly half an hour on a rented 3090.
+
+## Cite
+
+```bibtex
+@software{borisov_latent_debate_2026,
+  author    = {Borisov, Vyacheslav},
+  title     = {Latent Debate Between LoRA Experts: hidden-state exchange,
+               its decodability, and where attribution breaks},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.22214122},
+  url       = {https://github.com/iconicompany/latent-debate}
+}
+```
+
+The DOI above is the *concept* DOI — it always resolves to the latest version.
 
 ---
 
