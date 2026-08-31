@@ -2,3 +2,4 @@ __pycache__/
 *.pyc
 .venv/
 latents_cache.pt
+e5_results.json
