@@ -1,0 +1,147 @@
+{
+  "base": "unsloth/Qwen2.5-3B-Instruct",
+  "heldout_n": 59,
+  "results": [
+    {
+      "judge": "expert-1",
+      "F1": 0.875,
+      "acc": 0.831,
+      "index_MAE": 2.2,
+      "tp": 35,
+      "fp": 0,
+      "fn": 10,
+      "tn": 14,
+      "unparsed": 0,
+      "n": 59
+    },
+    {
+      "judge": "expert-2",
+      "F1": 1.0,
+      "acc": 1.0,
+      "index_MAE": 0.7,
+      "tp": 45,
+      "fp": 0,
+      "fn": 0,
+      "tn": 14,
+      "unparsed": 0,
+      "n": 59
+    },
+    {
+      "judge": "expert-3",
+      "F1": 0.875,
+      "acc": 0.831,
+      "index_MAE": 2.1,
+      "tp": 35,
+      "fp": 0,
+      "fn": 10,
+      "tn": 14,
+      "unparsed": 0,
+      "n": 59
+    },
+    {
+      "judge": "expert-4",
+      "F1": 1.0,
+      "acc": 1.0,
+      "index_MAE": 0.9,
+      "tp": 45,
+      "fp": 0,
+      "fn": 0,
+      "tn": 14,
+      "unparsed": 0,
+      "n": 59
+    },
+    {
+      "judge": "expert-5",
+      "F1": 0.875,
+      "acc": 0.831,
+      "index_MAE": 2.1,
+      "tp": 35,
+      "fp": 0,
+      "fn": 10,
+      "tn": 14,
+      "unparsed": 0,
+      "n": 59
+    },
+    {
+      "judge": "majority (E3)",
+      "F1": 0.875,
+      "acc": 0.831,
+      "index_MAE": 1.5,
+      "tp": 35,
+      "fp": 0,
+      "fn": 10,
+      "tn": 14,
+      "unparsed": 0,
+      "n": 59
+    },
+    {
+      "judge": "mean-index",
+      "F1": 0.875,
+      "acc": 0.831,
+      "index_MAE": 1.4,
+      "tp": 35,
+      "fp": 0,
+      "fn": 10,
+      "tn": 14,
+      "unparsed": 0,
+      "n": 59
+    },
+    {
+      "judge": "median-index",
+      "F1": 0.875,
+      "acc": 0.831,
+      "index_MAE": 1.5,
+      "tp": 35,
+      "fp": 0,
+      "fn": 10,
+      "tn": 14,
+      "unparsed": 0,
+      "n": 59
+    },
+    {
+      "judge": "pass_from_index",
+      "F1": 0.875,
+      "acc": 0.831,
+      "index_MAE": 1.5,
+      "tp": 35,
+      "fp": 0,
+      "fn": 10,
+      "tn": 14,
+      "unparsed": 0,
+      "n": 59
+    },
+    {
+      "judge": "text-debate maj",
+      "F1": 1.0,
+      "acc": 1.0,
+      "index_MAE": 2.9,
+      "tp": 45,
+      "fp": 0,
+      "fn": 0,
+      "tn": 14,
+      "unparsed": 0,
+      "n": 59
+    },
+    {
+      "judge": "latent-debate maj",
+      "F1": 1.0,
+      "acc": 1.0,
+      "index_MAE": 0.7,
+      "tp": 45,
+      "fp": 0,
+      "fn": 0,
+      "tn": 14,
+      "unparsed": 0,
+      "n": 59
+    }
+  ],
+  "summary": {
+    "single_expert_mean": 0.925,
+    "single_expert_sd": 0.068,
+    "single_best": 1.0,
+    "conformism_text_broke": 10,
+    "conformism_text_total": 265,
+    "conformism_latent_broke": 12,
+    "conformism_latent_total": 265
+  }
+}

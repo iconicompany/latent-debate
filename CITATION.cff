@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: >-
+  Latent Debate Between LoRA Experts: hidden-state exchange,
+  its decodability, and where attribution breaks
+message: If you use this dataset or code, please cite it.
+type: software
+authors:
+  - family-names: Borisov
+    given-names: Vyacheslav
+    affiliation: Iconicompany LLC
+abstract: >-
+  An ensemble of LoRA adapters over one frozen Qwen2.5-3B assesses technical
+  interviews by exchanging hidden states instead of text. The repository ships a
+  synthetic benchmark whose ground truth is known by construction (300 candidates,
+  latent profile first, transcript second, deterministic hiring rule), a decoder
+  that reconstructs an expert's verdict from its hidden state alone with three
+  controls, and the raw outputs behind every reported number. Main results: latent
+  debate beats every naive aggregation on an ensemble that errs systematically;
+  an individual expert's latent decodes for two roles out of three; and the
+  averaged channel message loses the identity of its sender in 75 of 75 cases,
+  so the debate itself is not auditable by that mechanism.
+keywords:
+  - mixture of experts
+  - LoRA
+  - hidden states
+  - interpretability
+  - multi-agent debate
+  - auditability
+license: MIT

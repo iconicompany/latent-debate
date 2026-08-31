@@ -1,0 +1,27 @@
+{
+  "base": "unsloth/Qwen2.5-3B-Instruct",
+  "repeats": 20,
+  "prompt_tokens_median": 1336,
+  "generated_tokens_median": 134,
+  "text_reply_ms": {
+    "median": 5793.8,
+    "min": 4142.9,
+    "max": 8005.5
+  },
+  "latent_reply_ms": {
+    "median": 197.4,
+    "min": 156.6,
+    "max": 213.1
+  },
+  "speedup": 29.3,
+  "_provenance": {
+    "date": "2026-08-30",
+    "hardware": "vast.ai RTX 3090 24GB, offer 48373614, contract 49228630",
+    "image": "pytorch/pytorch:2.5.1-cuda12.1-cudnn9-runtime",
+    "data": "e8b/dataset-v2-seniority.jsonl (md5 22ec83f8f333be66cd15fc9f0e040324)",
+    "script": "e4/measure_latency.py (md5 ab9b9eedee416aa35229686c489028e2)",
+    "cmd": "python measure_latency.py --data data.jsonl --base unsloth/Qwen2.5-3B-Instruct --repeats 20",
+    "quantization": "4bit nf4, bfloat16 compute",
+    "note": "Заменяет НЕПОДТВЕРЖДЁННУЮ цифру ×67 (122 мс против 8135 мс), названную в переписке и не сохранённую артефактом. Разница объясняется длиной текстовой реплики: здесь модель отдаёт компактный JSON и останавливается на 134 токенах из разрешённых 250. Ускорение линейно растёт с длиной реплики: ~43 мс/токен генерации против 197 мс на один forward-проход, то есть при 250 токенах вышло бы около ×55."
+  }
+}

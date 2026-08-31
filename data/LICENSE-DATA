@@ -1,0 +1,8 @@
+# Dataset license
+
+`data/council-N300.jsonl` is licensed under **Creative Commons Attribution 4.0
+International (CC BY 4.0)**: https://creativecommons.org/licenses/by/4.0/
+
+The data is fully synthetic. It contains no personal data and describes no real person.
+
+When using it, please cite the Zenodo DOI of this repository.
