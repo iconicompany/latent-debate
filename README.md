@@ -3,6 +3,8 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22214122.svg)](https://doi.org/10.5281/zenodo.22214122)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
+> **Correction (version 2, 27.11.2026).** The headline result did not replicate: on a corrected dataset (E8b) latent debate reduced F1 from 0.923 (voting) to 0.795. The v1 dataset had only 18 distinct situations, so F1 = 1.000 reflected bucket recognition, not the benefit of debate. See [paper/CORRECTION.md](paper/CORRECTION.md).
+
 Several LoRA adapters share one frozen Qwen2.5-3B and assess a technical interview. Instead of
 exchanging text, they exchange **hidden states**. This repository contains the data, the code and
 the raw outputs behind three findings — two positive and one negative.

@@ -7,6 +7,8 @@ date: "2026-08-31"
 # Latent Debate Beats Voting but Fails Its Own Audit
 ### Decoding Hidden-State Exchange Between LoRA Experts
 
+> **Correction in version 2 (27.11.2026):** the headline result (F1 = 1.000 for latent debate, E4) did not replicate on a corrected dataset (E8b). See `CORRECTION.md`.
+
 **Preprint, v1 — 31 August 2026.** Code and raw results: `moe_lora_eval/e4/`, `moe_lora_eval/e5/`.
 
 ---
